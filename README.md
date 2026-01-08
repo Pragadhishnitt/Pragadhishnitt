@@ -23,6 +23,7 @@
 - 👯 I’m looking to collaborate on **AI, Development, and Startups**
 - 💬 Ask me about **Python, React, Docker, Deep Learning**
 - 📫 How to reach me: **mppragadhishraaj@gmail.com**
+- 🌍 Check out my portfolio: **[pragadhish.vercel.app](https://pragadhish.vercel.app)**
 - ⚡ Fun fact: **I build AI agents that interview people!**
 
 ---
@@ -62,21 +63,6 @@
 | **[Agent Smith](https://github.com/Pragadhishnitt/Agent_Smith)** | Autonomous AI Interviewer & Market Research Agent. Conducts intelligent interviews and performs autonomous market research. | `Python` `LangChain` `OpenAI` `FastAPI` `Redis` |
 | **[CyberKavach](https://github.com/Kirthik1824/AI-WAF)** | Next-Gen WAF with Transformer-Powered Threat Detection. Real-time anomaly detection using deep learning. | `PyTorch` `Transformers` `Go` `Docker` `ClickHouse` |
 | **[EarlyBird](https://github.com/Pragadhishnitt/SLA_Prediction)** | Proactive SLA Breach Prediction Engine. Predicts SLA breaches hours before they occur using ML models. | `Scikit-learn` `TensorFlow` `Kafka` `Prometheus` |
-
----
-
-### 📊 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Pragadhishnitt&show_icons=true&theme=tokyonight&hide_border=true" alt="Pragadhishnitt" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Pragadhishnitt&layout=compact&theme=tokyonight&hide_border=true" alt="Pragadhishnitt" />
-</p>
-
-<p align="center">
-  <a href="https://github.com/Pragadhishnitt">
-    <img src="https://github-readme-streak-stats.herokuapp.com/?user=Pragadhishnitt&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
-  </a>
-</p>
 
 ---
 
