@@ -18,8 +18,8 @@
 ### 🧐 About Me
 
 - 🔭 I’m currently working on **Autonomous Systems & Deep Learning**
-- 🎓 I'm a Final year student at **National Institute of Technology Tiruchirapalli (CSE)**
-- 🌱 I’m currently learning **Backend Design, System Architecture, DevOps, and Blockchain**
+- 🎓 I'm a Data Systems Engineer at **Oracle India**
+- 🌱 I’m currently learning **Backend Design and System Architecture**
 - 👯 I’m looking to collaborate on **AI, Development, and Startups**
 - 💬 Ask me about **Python, React, Docker, Deep Learning**
 - 📫 How to reach me: **mppragadhishraaj@gmail.com**
